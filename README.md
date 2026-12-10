@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Weather-Aware Truck Routing
 
 React + Django app that generates three driving routes, samples weather at truck ETA along each, scores risk using the provided wind/rain/snow and load rules, recommends the safest route, and shows a 0–48 h weather heatmap.
@@ -52,4 +52,4 @@ Lexicographic comparison of: No Travel miles, Severe miles, High miles, mile-wei
 - Frontend (Vercel/Netlify): root `frontend`, build `npm run build`, output `dist`, env `VITE_API_URL=https://your-backend`.
 =======
 # Weather-Aware-Truck-Routing
->>>>>>> c431f04352aa1a4e367fa9b8ac5d7add55981d04
+
