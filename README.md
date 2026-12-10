@@ -142,6 +142,8 @@ Each checkpoint owns the miles from itself to the next checkpoint. The destinati
 
 ## Tests
 
+<<<<<<< HEAD
+
 ```
 cd backend
 python manage.py test
@@ -163,3 +165,4 @@ Covers the wind / rain / snow bands, the load rules, checkpoint spacing, point i
 - Root directory: `frontend`
 - Build: `npm run build`, output: `dist`
 - Environment variable: `VITE_API_URL=<backend URL>` (no trailing slash). Redeploy after changing it.
+  =======================================================================
