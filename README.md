@@ -51,5 +51,5 @@ Lexicographic comparison of: No Travel miles, Severe miles, High miles, mile-wei
 - Backend (Render/Railway): root `backend`, build `pip install -r requirements.txt`, start `gunicorn config.wsgi`. Env: `DJANGO_SECRET_KEY`, `DJANGO_DEBUG=0`, `ALLOWED_HOSTS`, `CORS_ORIGINS=https://your-frontend`.
 - Frontend (Vercel/Netlify): root `frontend`, build `npm run build`, output `dist`, env `VITE_API_URL=https://your-backend`.
 =======
-# Weather-Aware-Truck-Routing
+
 
