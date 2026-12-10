@@ -47,9 +47,6 @@ Boundary choice: shared edges (e.g. 0.25 in/hr) fall in the higher band; the top
 ## Recommendation
 Lexicographic comparison of: No Travel miles, Severe miles, High miles, mile-weighted average risk (0–4, rounded to 2 dp), travel time. The response includes which criterion decided the choice.
 
-## Deploy
-- Backend (Render/Railway): root `backend`, build `pip install -r requirements.txt`, start `gunicorn config.wsgi`. Env: `DJANGO_SECRET_KEY`, `DJANGO_DEBUG=0`, `ALLOWED_HOSTS`, `CORS_ORIGINS=https://your-frontend`.
-- Frontend (Vercel/Netlify): root `frontend`, build `npm run build`, output `dist`, env `VITE_API_URL=https://your-backend`.
 =======
 
 
